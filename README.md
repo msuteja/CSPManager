@@ -26,7 +26,7 @@ sc.exe create "CSPManager" binPath= "C:\CSPManager\CSPManager.exe" start= demand
 Edit the published `appsettings.json`, then run the following commands to run as a Windows Service:
 
 ```powershell
-sc start "CSPManager"
+sc.exe start "CSPManager"
 ```
 
 ## Configuration structure
