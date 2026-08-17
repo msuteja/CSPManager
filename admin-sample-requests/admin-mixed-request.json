@@ -1,0 +1,23 @@
+{
+  "author": "it-admin",
+  "actions": {
+    "add": {
+      "directives": [
+        {
+          "directive": "media-src",
+          "createDirective": true,
+          "keywords": ["self"],
+          "urls": ["https://www.microsoft.com"]
+        }
+      ]
+    },
+    "delete": {
+      "directives": [
+        {
+          "directive": "object-src",
+          "deleteDirective": true
+        }
+      ]
+    }
+  }
+}

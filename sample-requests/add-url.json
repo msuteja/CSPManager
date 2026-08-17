@@ -1,0 +1,16 @@
+{
+  "actions": {
+    "add": {
+      "directives": [
+        {
+          "directive": "script-src",
+          "urls": ["https://www.microsoft.com", "https://learn.microsoft.com"]
+        },
+        {
+          "directive": "img-src",
+          "urls": ["https://www.google.com", "https://www.cloudflare.com"]
+        }
+      ]
+    }
+  }
+}

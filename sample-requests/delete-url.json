@@ -1,0 +1,12 @@
+{
+  "actions": {
+    "delete": {
+      "directives": [
+        {
+          "directive": "script-src",
+          "urls": ["*.quora.com", "https://static.example.com"]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "author": "it-admin",
+  "actions": {
+    "add": {
+      "directives": [
+        {
+          "directive": "worker-src",
+          "createDirective": true,
+          "keywords": [
+            "self",
+            "unsafe-inline"
+          ],
+          "urls": [
+            "https://www.microsoft.com",
+            "https://learn.microsoft.com"
+          ]
+        },
+        {
+          "directive": "upgrade-insecure-requests",
+          "createDirective": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "actions": {
+    "edit": {
+      "directives": [
+        {
+          "directive": "script-src",
+          "urlReplacements": [
+            {
+              "oldUrl": "*.quora.com",
+              "newUrl": "https://www.microsoft.com"
+            },
+            {
+              "oldUrl": "https://static.example.com",
+              "newUrl": "https://learn.microsoft.com"
+            }
+          ]
+        },
+        {
+          "directive": "img-src",
+          "urlReplacements": [
+            {
+              "oldUrl": "https://images.example.com",
+              "newUrl": "https://www.cloudflare.com"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

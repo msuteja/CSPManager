@@ -1,0 +1,34 @@
+{
+  "author": "web-security-team",
+  "actions": {
+    "add": {
+      "directives": [
+        {
+          "directive": "script-src",
+          "urls": ["https://www.microsoft.com", "https://learn.microsoft.com"]
+        }
+      ]
+    },
+    "edit": {
+      "directives": [
+        {
+          "directive": "img-src",
+          "urlReplacements": [
+            {
+              "oldUrl": "https://old-images.example.com",
+              "newUrl": "https://www.cloudflare.com"
+            }
+          ]
+        }
+      ]
+    },
+    "delete": {
+      "directives": [
+        {
+          "directive": "connect-src",
+          "urls": ["https://old-api.example.com"]
+        }
+      ]
+    }
+  }
+}

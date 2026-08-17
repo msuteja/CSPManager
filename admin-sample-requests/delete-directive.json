@@ -1,0 +1,13 @@
+{
+  "author": "it-admin",
+  "actions": {
+    "delete": {
+      "directives": [
+        {
+          "directive": "worker-src",
+          "deleteDirective": true
+        }
+      ]
+    }
+  }
+}

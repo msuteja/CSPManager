@@ -1,0 +1,39 @@
+{
+  "author": "it-admin",
+  "actions": {
+    "add": {
+      "directives": [
+        {
+          "directive": "script-src",
+          "keywords": [
+            "unsafe-inline",
+            "unsafe-eval"
+          ]
+        }
+      ]
+    },
+    "edit": {
+      "directives": [
+        {
+          "directive": "script-src",
+          "keywordReplacements": [
+            {
+              "oldKeyword": "unsafe-eval",
+              "newKeyword": "strict-dynamic"
+            }
+          ]
+        }
+      ]
+    },
+    "delete": {
+      "directives": [
+        {
+          "directive": "script-src",
+          "keywords": [
+            "unsafe-inline"
+          ]
+        }
+      ]
+    }
+  }
+}
